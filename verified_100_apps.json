@@ -1,0 +1,1854 @@
+[
+  {
+    "app_id": 1,
+    "app_name": "Salesforce",
+    "category": "CRM and Sales",
+    "one_line_summary": "Enterprise cloud platform for customer relationship management and sales automation.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API, SOAP API, Bulk API, Connect REST API, Apex REST",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_intro.htm",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 2,
+    "app_name": "HubSpot",
+    "category": "CRM and Sales",
+    "one_line_summary": "HubSpot is a customer relationship management platform providing sales, marketing, service, and content management tools.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token",
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST APIs, Webhooks, and GraphQL for managing contacts, deals, companies, tickets, and marketing assets.",
+    "existing_mcp": "Yes, multiple community MCP servers exist (e.g., hubspot-mcp) enabling CRM search and contact management.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.hubspot.com/docs/api/overview",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 3,
+    "app_name": "Pipedrive",
+    "category": "CRM and Sales",
+    "one_line_summary": "A web-based CRM and intelligent revenue management platform for sales teams.",
+    "auth_methods": [
+      "API Key",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for managing deals, organizations, people, activities, and pipelines.",
+    "existing_mcp": "Multiple community-maintained MCP servers available on GitHub.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://pipedrive.readme.io/docs/getting-started",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 4,
+    "app_name": "Attio",
+    "category": "CRM and Sales",
+    "one_line_summary": "A data-driven CRM platform that provides a robust API for managing objects, records, and relationships.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API covering objects, records, attributes, and workspace settings.",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.attio.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 5,
+    "app_name": "Twenty",
+    "category": "CRM and Sales",
+    "one_line_summary": "An open-source CRM platform that allows users to self-host or use their cloud service.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Open Source / Local",
+    "api_surface": "GraphQL API",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.twenty.com/dev/api/graphql/introduction",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Open Source / Local)",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 6,
+    "app_name": "Podio",
+    "category": "CRM and Sales",
+    "one_line_summary": "Online work platform for collaboration, task management, and CRM.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for apps, items, spaces, and organizations",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.podio.com/",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 7,
+    "app_name": "Zoho CRM",
+    "category": "CRM and Sales",
+    "one_line_summary": "A comprehensive cloud-based customer relationship management platform for managing sales processes and customer data.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Zoho CRM REST APIs allow developers to access, create, update, and delete CRM records through standard HTTP methods.",
+    "existing_mcp": "Not found",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 8,
+    "app_name": "Close",
+    "category": "CRM and Sales",
+    "one_line_summary": "A sales CRM platform that provides a robust REST API for managing leads, contacts, opportunities, and activities.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.close.com/rest-api/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 9,
+    "app_name": "Copper",
+    "category": "CRM and Sales",
+    "one_line_summary": "A CRM platform designed for Google Workspace users to manage leads and customer relationships.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for managing leads, people, companies, opportunities, and activities.",
+    "existing_mcp": "None known",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.copper.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 10,
+    "app_name": "DealCloud",
+    "category": "CRM and Sales",
+    "one_line_summary": "A specialized CRM and deal management platform for financial services and private capital markets.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "REST API for managing deal lifecycle, relationships, and contacts.",
+    "existing_mcp": "None identified",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Documentation and API access are strictly gated; developers require an existing enterprise client account and authorization from DealCloud support/sales to obtain credentials.",
+    "evidence_url": "https://api.docs.dealcloud.com",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 11,
+    "app_name": "Zendesk",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "A comprehensive customer service and engagement platform providing robust REST APIs for ticket management, user data, and help center content.",
+    "auth_methods": [
+      "Basic",
+      "Bearer/Token",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Comprehensive REST API for tickets, users, organizations, and help center knowledge base.",
+    "existing_mcp": "Multiple community-maintained MCP servers available for Zendesk integration.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.zendesk.com/api-reference/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 12,
+    "app_name": "Intercom",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "A customer service platform providing tools for messaging, support, and engagement.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for conversations, tickets, contacts, and articles",
+    "existing_mcp": "https://github.com/modelcontextprotocol/servers",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.intercom.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 13,
+    "app_name": "Freshdesk",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "Cloud-based customer support software offering ticketing, knowledge base, and multi-channel communication tools.",
+    "auth_methods": [
+      "API Key",
+      "Basic"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API covering tickets, contacts, agents, groups, and automation.",
+    "existing_mcp": "Multiple community-maintained implementations available.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.freshdesk.com/api/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 14,
+    "app_name": "Front",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "A customer communication platform that provides an API for managing conversations, messages, and contact data.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Comprehensive REST API for managing inboxes, conversations, comments, and messages.",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://dev.frontapp.com/docs",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 15,
+    "app_name": "Pylon",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "Unified customer support platform for B2B SaaS that integrates with Slack and Discord.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Pylon API for managing tickets, issues, and customer communications.",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.usepylon.com/pylon-docs/developer/api",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Human Audit Fix (Pass 2 misread marketing site as gated)"
+  },
+  {
+    "app_id": 16,
+    "app_name": "LiveAgent",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "LiveAgent is a help desk and live chat software platform offering REST APIs for managing tickets, customers, and agent operations.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API v3",
+    "existing_mcp": "No",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://api.liveagent.com/docs/v3/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 17,
+    "app_name": "Plain",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "Plain is a support platform that provides a customer support API to manage tickets and customer conversations.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.plain.com/api/overview",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 18,
+    "app_name": "Help Scout",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "Help Scout is a customer support platform offering helpdesk software with a REST API for conversation, mailbox, and customer management.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.helpscout.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 19,
+    "app_name": "Gorgias",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "A customer service platform for e-commerce stores providing integrated support ticketing and helpdesk solutions.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for tickets, customers, messages, events, and helpdesk configuration.",
+    "existing_mcp": "None discovered in public registries",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.gorgias.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 20,
+    "app_name": "Gladly",
+    "category": "Support and Helpdesk",
+    "one_line_summary": "A customer service platform focused on personalizing customer support interactions.",
+    "auth_methods": [
+      "Basic"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "REST API for managing customers, conversations, and tasks.",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Gladly does not provide public, self-serve developer access; documentation is gated and API credentials require enterprise partnership.",
+    "evidence_url": "https://developer.gladly.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 21,
+    "app_name": "Slack",
+    "category": "Communications and Messaging",
+    "one_line_summary": "A channel-based messaging platform for team collaboration and communication.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Web API, Events API, Socket Mode",
+    "existing_mcp": "Available (Community or Official)",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://api.slack.com/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 22,
+    "app_name": "Twilio",
+    "category": "Communications and Messaging",
+    "one_line_summary": "Cloud communications platform for building SMS, voice, and messaging applications.",
+    "auth_methods": [
+      "Basic",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API, Twilio SDKs, TwiML",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://www.twilio.com/docs/api",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 23,
+    "app_name": "Zoho Cliq",
+    "category": "Communications and Messaging",
+    "one_line_summary": "A team communication and collaboration platform with developer tools for custom bots and integrations.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Zoho Cliq REST API, Deluge Scripting, Bots, Commands, and Widgets.",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://www.zoho.com/cliq/help/rest-api/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 24,
+    "app_name": "Lark (Larksuite)",
+    "category": "Communications and Messaging",
+    "one_line_summary": "An all-in-one collaboration suite including chat, calendar, docs, and video conferencing.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Lark Open Platform supports a wide range of APIs including message, calendar, contact, and doc management.",
+    "existing_mcp": "Not officially listed, but likely exists in community repositories.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://open.larksuite.com/document/home",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 25,
+    "app_name": "Pumble",
+    "category": "Communications and Messaging",
+    "one_line_summary": "A team communication and messaging platform similar to Slack.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for workspace management, channels, and messaging.",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None identified",
+    "evidence_url": "https://pumble.com/help/integrations/pumble-api/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 26,
+    "app_name": "Discord",
+    "category": "Communications and Messaging",
+    "one_line_summary": "A platform for real-time communication via voice, video, and text channels.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Discord REST API and Gateway",
+    "existing_mcp": "Various community-driven MCP servers available",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://discord.com/developers/docs",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 27,
+    "app_name": "Telegram",
+    "category": "Communications and Messaging",
+    "one_line_summary": "A cloud-based instant messaging service providing a public Bot API for developers to create automated interactions.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Telegram Bot API",
+    "existing_mcp": "Multiple community-maintained MCP servers available for Telegram integration.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://core.telegram.org/bots/api",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 28,
+    "app_name": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "one_line_summary": "A platform enabling businesses to integrate WhatsApp messaging into their customer service and notification workflows via the Cloud API.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "RESTful API (Cloud API on Meta for Developers)",
+    "existing_mcp": "Multiple open-source implementations available for WhatsApp messaging via Twilio or Meta Graph API",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.facebook.com/docs/whatsapp",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 29,
+    "app_name": "Aircall",
+    "category": "Communications and Messaging",
+    "one_line_summary": "A cloud-based call center software that integrates telephony and communication workflows.",
+    "auth_methods": [
+      "API Key",
+      "Basic"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for managing contacts, calls, SMS, and user management.",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.aircall.io/api-references/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 30,
+    "app_name": "Vonage",
+    "category": "Communications and Messaging",
+    "one_line_summary": "Cloud communications platform providing APIs for SMS, voice, video, and messaging.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token",
+      "Basic"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "SMS, Voice, Video, Verify, Messages, and AI-related communications APIs.",
+    "existing_mcp": "None identified in official registry",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.vonage.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 31,
+    "app_name": "Google Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "A comprehensive advertising platform that allows businesses to display ads, product listings, and service offerings to web users.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Admin/Approval Gate",
+    "api_surface": "Google Ads API",
+    "existing_mcp": "https://github.com/modelcontextprotocol/servers",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Developer Token requires Google Ads API Center review/approval for production",
+    "evidence_url": "https://developers.google.com/google-ads/api/docs/start",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Human Audit Fix (OAuth2 is self-serve, but Dev Token is approval-gated)"
+  },
+  {
+    "app_id": 32,
+    "app_name": "Meta Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "Meta Marketing API for managing ads, campaigns, and marketing data on Facebook and Instagram.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API, Graph API",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.facebook.com/docs/marketing-apis",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 33,
+    "app_name": "LinkedIn Ads",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "Advertising and marketing API to manage campaigns, ad accounts, and conversion tracking.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for Ad Accounts, Campaigns, Creatives, and Reporting.",
+    "existing_mcp": "None known in official registries",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 34,
+    "app_name": "GoHighLevel",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "All-in-one sales and marketing platform providing automation, CRM, and funnel building capabilities.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Comprehensive REST API for managing contacts, opportunities, calendars, campaigns, and agency-level settings.",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://highlevel.stoplight.io/docs/integrations/eb52a12513f57-overview",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 35,
+    "app_name": "Mailchimp",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "An all-in-one marketing platform that provides an extensive REST API for managing audiences, campaigns, and reports.",
+    "auth_methods": [
+      "API Key",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API v3.0, Webhooks, and Embedded Forms.",
+    "existing_mcp": "There are existing community-maintained MCP servers for Mailchimp, though none are official.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://mailchimp.com/developer/marketing/api/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 36,
+    "app_name": "Klaviyo",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "A marketing automation platform providing APIs for email, SMS, and data synchronization.",
+    "auth_methods": [
+      "Bearer/Token",
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Klaviyo API (v2024-10-15)",
+    "existing_mcp": "Unknown",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.klaviyo.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 37,
+    "app_name": "systeme.io",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "All-in-one marketing platform for sales funnels, email marketing, and course hosting.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Systeme.io Public API supports managing contacts, tags, courses, and funnel transactions.",
+    "existing_mcp": "None discovered in public registry.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://systeme.io/api",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 38,
+    "app_name": "Pinterest",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "Pinterest API v5 allows programmatic access to create and manage pins, boards, catalogs, ad campaigns, and analytics.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API v5",
+    "existing_mcp": "No",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.pinterest.com/docs/api/v5/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 39,
+    "app_name": "Threads (Meta)",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "Threads API allows developers to publish posts, retrieve insights, and manage interactions on the Threads platform.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Threads API (Graph API)",
+    "existing_mcp": "None known",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.facebook.com/docs/threads",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 40,
+    "app_name": "SendGrid",
+    "category": "Marketing, Ads, Email and Social",
+    "one_line_summary": "Cloud-based email delivery and marketing platform with public developer APIs.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for sending emails, managing contacts, stats, and templates.",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.sendgrid.com/api-reference/",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 41,
+    "app_name": "Shopify",
+    "category": "Ecommerce",
+    "one_line_summary": "Comprehensive ecommerce platform enabling developers to build apps, manage stores, and integrate services via REST and GraphQL APIs.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST and GraphQL APIs for products, orders, customers, and store management.",
+    "existing_mcp": "Various community MCP servers exist.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://shopify.dev/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 42,
+    "app_name": "WooCommerce",
+    "category": "Ecommerce",
+    "one_line_summary": "Open-source ecommerce platform for WordPress with a comprehensive REST API for store management.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for products, orders, customers, coupons, and reports",
+    "existing_mcp": "Multiple community-maintained MCP servers exist on GitHub",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 43,
+    "app_name": "BigCommerce",
+    "category": "Ecommerce",
+    "one_line_summary": "BigCommerce provides a robust e-commerce platform with a comprehensive set of REST and GraphQL APIs for store management, catalog, orders, and customer data.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API and GraphQL API covering Storefront, Catalog, Orders, Customers, Marketing, and Checkout workflows.",
+    "existing_mcp": "None documented",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.bigcommerce.com/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 44,
+    "app_name": "Salesforce Commerce Cloud",
+    "category": "Ecommerce",
+    "one_line_summary": "Enterprise ecommerce platform offering comprehensive APIs for storefronts, product management, and order processing.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "Salesforce Commerce API (SCAPI) and B2C Commerce OCAPI",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Access to Salesforce Commerce Cloud environments requires a commercial relationship and official partnership with Salesforce; individual developer self-serve access to production-like APIs is not publicly available.",
+    "evidence_url": "https://developer.salesforce.com/docs/commerce",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 45,
+    "app_name": "Magento (Adobe Commerce)",
+    "category": "Ecommerce",
+    "one_line_summary": "An open-source and enterprise-grade ecommerce platform offering extensive REST and GraphQL APIs for store management and integrations.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API and GraphQL API",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.adobe.com/commerce/webapi/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 46,
+    "app_name": "Squarespace",
+    "category": "Ecommerce",
+    "one_line_summary": "A website building and ecommerce platform that provides a robust API for managing store content, orders, and products.",
+    "auth_methods": [
+      "API Key",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API covering Orders, Products, Inventory, Profiles, and Analytics.",
+    "existing_mcp": "Not found in official registries.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.squarespace.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 47,
+    "app_name": "Ecwid",
+    "category": "Ecommerce",
+    "one_line_summary": "Ecwid is an e-commerce platform that allows merchants to build online stores and sell products across various channels.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for product management, orders, customers, and store settings.",
+    "existing_mcp": "None documented",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://api-docs.ecwid.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 48,
+    "app_name": "Gumroad",
+    "category": "Ecommerce",
+    "one_line_summary": "A platform for creators to sell products, services, and subscriptions directly to their audience.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API allowing management of products, orders, customers, and payouts.",
+    "existing_mcp": "None discovered in public registries.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None identified; API is public and accessible via account-generated tokens.",
+    "evidence_url": "https://gumroad.com/api",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 49,
+    "app_name": "Amazon Selling Partner API (SP-API)",
+    "category": "Ecommerce",
+    "one_line_summary": "A REST-based API that helps Amazon selling partners programmatically access their data on orders, shipments, payments, and more.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Admin/Approval Gate",
+    "api_surface": "Orders, Listings, Reports, Feeds, Finances, Notifications, Merchant Fulfillment, Vendor Direct Fulfillment.",
+    "existing_mcp": "None officially identified as standard, but several community-based wrappers exist.",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Requires a registered Amazon professional seller account and formal application/approval process for the Developer Central developer profile.",
+    "evidence_url": "https://developer-docs.amazon.com/sp-api",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Admin/Approval Gate)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 50,
+    "app_name": "Fanbasis",
+    "category": "Ecommerce",
+    "one_line_summary": "Fanbasis is a platform for creator-led merchandise and fan engagement stores.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "API keys exist but are not public documented",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Public documentation is absent; API keys are only available through enterprise or partner access.",
+    "evidence_url": "https://fanbasis.com",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - No Public API (Partner / Sales Gated)",
+    "verification_status": "Corrected in Pass 2 (was: Blocked - No Public API (Partner / Sales Gated))"
+  },
+  {
+    "app_id": 51,
+    "app_name": "DataForSEO",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "Provides a comprehensive suite of APIs for SEO data, search engine results, backlinks, and keyword research.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for SEO, SERP, Backlinks, On-Page, and Keyword research data.",
+    "existing_mcp": "None discovered in public registries.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.dataforseo.com",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 52,
+    "app_name": "SE Ranking",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "SEO software platform offering keyword rank tracking, website audit, and backlink analysis tools.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Paid Plan Required",
+    "api_surface": "RESTful API providing access to keyword rankings, research data, and site auditing results.",
+    "existing_mcp": "None known",
+    "buildability_verdict": "Ready (Paid/Account Needed)",
+    "main_blocker": "Requires a paid subscription plan to generate an API key.",
+    "evidence_url": "https://seranking.com/api.html",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready (Paid/Account Needed) (Paid Plan Required)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 53,
+    "app_name": "Ahrefs",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "Comprehensive SEO tool suite providing deep insights into backlinks, organic search, and keyword rankings via API.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Paid Plan Required",
+    "api_surface": "REST API (V2 and V3) for site explorer, backlink research, and content explorer data.",
+    "existing_mcp": "Not found",
+    "buildability_verdict": "Ready (Paid/Account Needed)",
+    "main_blocker": "Requires a valid Ahrefs subscription to generate API keys.",
+    "evidence_url": "https://ahrefs.com/api",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready (Paid/Account Needed) (Paid Plan Required)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 54,
+    "app_name": "MrScraper",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "A web scraping and data extraction service providing structured data from websites.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.mrscraper.com",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 55,
+    "app_name": "Apify",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "A cloud platform for web scraping and browser automation that provides tools to turn any website into structured data.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API, JavaScript Client, Python Client",
+    "existing_mcp": "Not natively provided, but highly compatible with custom MCP integration",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.apify.com/api/v2",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 56,
+    "app_name": "Firecrawl",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "A service that crawls websites and converts them into LLM-ready markdown.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for crawling, scraping, and extracting data from websites.",
+    "existing_mcp": "https://github.com/mendableai/firecrawl",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.firecrawl.dev/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 57,
+    "app_name": "Bright Data",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "A data collection platform offering proxies, web scrapers, and datasets for automated data extraction.",
+    "auth_methods": [
+      "API Key",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for Proxy Management, Scraper APIs, and Dataset management.",
+    "existing_mcp": "None discovered in current search",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.brightdata.com/api-reference/",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 58,
+    "app_name": "Sherlock",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "An open-source Python tool and CLI to hunt down social media accounts by username across 400+ websites.",
+    "auth_methods": [
+      "No Public Auth"
+    ],
+    "access_type": "Open Source / Local",
+    "api_surface": "Python Package / CLI",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "CLI tool (no hosted SaaS API; requires local/container execution)",
+    "evidence_url": "https://github.com/sherlock-project/sherlock",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Open Source / Local)",
+    "verification_status": "Human Audit Verified (Local Python CLI wrapper)"
+  },
+  {
+    "app_id": 59,
+    "app_name": "Waterfall.io",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "Data enrichment and contact intelligence platform for B2B lead generation.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "Unknown",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Public developer documentation is not accessible and API access requires an explicit key provisioned through private channels, preventing self-serve integration.",
+    "evidence_url": "https://waterfall.io",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 60,
+    "app_name": "Clay",
+    "category": "Data, SEO and Scraping",
+    "one_line_summary": "Clay is a data enrichment and prospecting platform that helps users find and enrich leads from multiple sources.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Paid Plan Required",
+    "api_surface": "Public API available for workspace data enrichment and lead management",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready (Paid/Account Needed)",
+    "main_blocker": "API access is strictly tied to paid workspace subscriptions.",
+    "evidence_url": "https://clay.com/docs/api-reference",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready (Paid/Account Needed) (Self-Serve (Free/Trial))",
+    "verification_status": "Corrected in Pass 2 (was: Ready (Paid/Account Needed) (Self-Serve (Free/Trial)))"
+  },
+  {
+    "app_id": 61,
+    "app_name": "GitHub",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Comprehensive developer platform providing REST and GraphQL APIs for repository management, issues, pull requests, and automation.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST and GraphQL APIs available for full repository and organization management.",
+    "existing_mcp": "Multiple open-source community MCP servers exist for GitHub.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.github.com/rest",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 62,
+    "app_name": "Vercel",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Cloud platform for static sites and serverless functions that provides a comprehensive REST API for deployment and project management.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "None known in official registries, but technically viable",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://vercel.com/docs/rest-api",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 63,
+    "app_name": "Netlify",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Netlify API platform for web development and hosting automation",
+    "auth_methods": [
+      "Bearer/Token",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.netlify.com/api/get-started/",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 64,
+    "app_name": "Cloudflare",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Cloudflare provides a comprehensive suite of cloud services including CDN, security, serverless compute (Workers), and storage (R2/KV).",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Extensive REST API for managing DNS, workers, pages, zones, analytics, and security settings.",
+    "existing_mcp": "Multiple community-maintained MCP servers exist for Cloudflare Workers and KV management.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.cloudflare.com/api/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 65,
+    "app_name": "Supabase",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Open-source Firebase alternative providing a suite of backend tools including database, auth, and storage.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "RESTful API (Auto-generated from Postgres schema) and Supabase Client SDKs.",
+    "existing_mcp": "https://github.com/modelcontextprotocol/servers",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://supabase.com/docs",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 66,
+    "app_name": "Neo4j",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Graph database management system for storing and querying highly connected data.",
+    "auth_methods": [
+      "Basic",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Neo4j Bolt Protocol, Cypher query language, Neo4j Drivers (Python, Java, JS, etc.)",
+    "existing_mcp": "Yes, Neo4j provides MCP (Model Context Protocol) servers for graph database integration.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://neo4j.com/docs/api/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 67,
+    "app_name": "Snowflake",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Cloud-based data warehouse and data platform for storing, processing, and analyzing large datasets.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Snowflake SQL API, Snowpark, and various language-specific connectors (Python, Java, Node.js).",
+    "existing_mcp": "Not officially provided by Snowflake, but community implementations exist for SQL interaction.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.snowflake.com/en/developer-guide",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 68,
+    "app_name": "MongoDB Atlas",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "A fully managed multi-cloud developer data platform provided as a database-as-a-service.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API, Admin API, and MongoDB Data API for programmatic access to cluster management and data operations.",
+    "existing_mcp": "There are community-maintained MCP servers available for MongoDB.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://www.mongodb.com/docs/atlas/api/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 69,
+    "app_name": "Datadog",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "A monitoring and analytics platform for cloud-scale applications, providing metrics, traces, and logs.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Extensive REST API for metrics, events, dashboards, monitors, logs, and trace management.",
+    "existing_mcp": "Multiple community-maintained MCP servers exist for Datadog telemetry and log querying.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.datadoghq.com/api/latest/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 70,
+    "app_name": "Sentry",
+    "category": "Developer, Infra and Data platforms",
+    "one_line_summary": "Sentry is an error tracking and performance monitoring platform for application developers.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Extensive REST API for managing issues, projects, releases, and organization data.",
+    "existing_mcp": "Not found in official registries, but technically viable.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.sentry.io/api/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 71,
+    "app_name": "Notion",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "A comprehensive workspace for notes, tasks, databases, and project management with a robust public API.",
+    "auth_methods": [
+      "Bearer/Token",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for pages, blocks, databases, users, comments, and search functionality.",
+    "existing_mcp": "Multiple community-maintained MCP servers exist, including notion-mcp.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.notion.com",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 72,
+    "app_name": "Airtable",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "A low-code platform for building collaborative apps and managing relational databases.",
+    "auth_methods": [
+      "Bearer/Token",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for CRUD operations on bases, tables, and records, plus metadata APIs.",
+    "existing_mcp": "Multiple community-maintained MCP servers available on GitHub.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://airtable.com/developers",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 73,
+    "app_name": "Linear",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "Issue tracking and project management platform for high-performance software teams.",
+    "auth_methods": [
+      "Bearer/Token",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "GraphQL API for managing issues, projects, cycles, and team workflows.",
+    "existing_mcp": "Multiple third-party community implementations exist.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.linear.app/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 74,
+    "app_name": "Jira",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "Issue and project tracking software by Atlassian with a robust developer API.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key",
+      "Basic"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API, Webhooks, GraphQL",
+    "existing_mcp": "Community MCP servers available",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 75,
+    "app_name": "Asana",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "Work management platform that allows teams to orchestrate work, from daily tasks to cross-functional strategic initiatives.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for tasks, projects, portfolios, teams, and user management.",
+    "existing_mcp": "Various community-driven MCP servers for Asana are available on GitHub.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developers.asana.com",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 76,
+    "app_name": "Monday.com",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "A cloud-based Work OS designed to help teams build custom workflow apps and manage projects.",
+    "auth_methods": [
+      "API Key",
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "GraphQL API",
+    "existing_mcp": "Available via community implementations",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.monday.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 77,
+    "app_name": "ClickUp",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "A cloud-based collaboration and project management tool that offers a comprehensive REST API for managing tasks, folders, spaces, and workflows.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "https://github.com/modelcontextprotocol/servers",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://clickup.com/api",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 78,
+    "app_name": "Coda",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "A collaborative document workspace combining documents and spreadsheets with a robust developer API for automation and extensions.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for documents, pages, tables, rows, and controls",
+    "existing_mcp": "Unknown",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://coda.io/developers",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 79,
+    "app_name": "Smartsheet",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "A cloud-based platform for work management and automation that offers a RESTful API for integrating external tools and AI agents.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "Not found in official registries",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://smartsheet.redoc.ly/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 80,
+    "app_name": "Harvest",
+    "category": "Productivity and Project Management",
+    "one_line_summary": "Time tracking and invoicing platform with a robust REST API for managing projects, tasks, and time entries.",
+    "auth_methods": [
+      "OAuth2",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API v2 allowing comprehensive access to time entries, project budgets, expenses, and invoicing data.",
+    "existing_mcp": "https://github.com/modelcontextprotocol/servers",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://help.getharvest.com/api-v2/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 81,
+    "app_name": "Stripe",
+    "category": "Finance and Fintech",
+    "one_line_summary": "A comprehensive suite of payment processing APIs for businesses to accept payments, manage subscriptions, and handle payouts.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Extensive REST API for Payments, Billing, Connect, Tax, Sigma, and Issuing.",
+    "existing_mcp": "Multiple community-maintained MCP servers exist for Stripe.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://stripe.com/docs/api",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 82,
+    "app_name": "Plaid",
+    "category": "Finance and Fintech",
+    "one_line_summary": "Plaid provides an API that enables applications to connect with users' bank accounts to access financial data and process payments.",
+    "auth_methods": [
+      "API Key",
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "None known",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://plaid.com/docs/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 83,
+    "app_name": "Binance",
+    "category": "Finance and Fintech",
+    "one_line_summary": "A global cryptocurrency exchange providing extensive APIs for spot, futures, and margin trading.",
+    "auth_methods": [
+      "API Key",
+      "HMAC/Signature"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Extensive REST and WebSocket APIs covering account management, market data, and order execution.",
+    "existing_mcp": "Multiple community-maintained MCP servers exist for Binance/crypto trading integrations.",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://binance-docs.github.io/apidocs/spot/en/",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 84,
+    "app_name": "Paygent Connect",
+    "category": "Finance and Fintech",
+    "one_line_summary": "Payment gateway integration services provided by Paygent to facilitate secure transaction processing.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "Payment processing, transaction management, and billing services.",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "The service requires a commercial merchant account and partner/sales interaction for onboarding; no public self-serve developer portal is accessible.",
+    "evidence_url": "https://www.paygent.co.jp/",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 85,
+    "app_name": "iPayX",
+    "category": "Finance and Fintech",
+    "one_line_summary": "Payment processing and billing automation platform.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "API-based payment management and billing functions.",
+    "existing_mcp": "None known",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Public documentation returns 401 errors, confirming that access is gated and requires specific credentials provided through a partner or sales process.",
+    "evidence_url": "https://ipayx.ai/docs",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 86,
+    "app_name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "one_line_summary": "Accounting and financial management platform for small businesses.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "QuickBooks Online Accounting API",
+    "existing_mcp": "Multiple open-source implementations available on GitHub",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.intuit.com",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 87,
+    "app_name": "Xero",
+    "category": "Finance and Fintech",
+    "one_line_summary": "Cloud-based accounting software for small businesses that provides a comprehensive REST API for financial data management.",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Comprehensive REST API for accounting, payroll, assets, and projects.",
+    "existing_mcp": "https://github.com/modelcontextprotocol/servers",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.xero.com",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 88,
+    "app_name": "Brex",
+    "category": "Finance and Fintech",
+    "one_line_summary": "Corporate card and spend management platform for businesses.",
+    "auth_methods": [
+      "OAuth2",
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API for payments, transfers, accounts, and card management.",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://developer.brex.com",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 89,
+    "app_name": "Ramp",
+    "category": "Finance and Fintech",
+    "one_line_summary": "Corporate card and spend management platform for businesses.",
+    "auth_methods": [
+      "Bearer/Token"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "Ramp API allows developers to access card, transaction, merchant, and department data, as well as manage reimbursements and expense workflows.",
+    "existing_mcp": "None known",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://docs.ramp.com",
+    "confidence_score": 8,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "High Confidence in Pass 1"
+  },
+  {
+    "app_id": 90,
+    "app_name": "PitchBook",
+    "category": "Finance and Fintech",
+    "one_line_summary": "A financial data and software company providing data on the private and public capital markets.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "PitchBook Data API",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Access is restricted to enterprise clients and requires a commercial agreement and direct interaction with the sales team to obtain credentials.",
+    "evidence_url": "https://pitchbook.com/platform/api",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 91,
+    "app_name": "NotebookLM",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "An AI-powered research assistant that allows users to interact with uploaded documents via a RAG-based interface.",
+    "auth_methods": [
+      "No Public Auth"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "NotebookLM does not currently offer a public API; users utilize the Gemini API for underlying LLM functionality.",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - No Public API",
+    "main_blocker": "NotebookLM is a standalone end-user application and does not expose a developer API or SDK for external tool integration.",
+    "evidence_url": "https://notebooklm.google.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - No Public API (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 92,
+    "app_name": "Otter AI",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "AI-powered meeting transcription and collaboration tool.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "None/Private",
+    "existing_mcp": "Yes (Official Otter MCP server)",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Public developer documentation is not accessible and API access is restricted to enterprise/partner integrations.",
+    "evidence_url": "https://help.otter.ai",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Corrected in Pass 2 + Human Verified (MCP & Enterprise API)"
+  },
+  {
+    "app_id": 93,
+    "app_name": "Fathom",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "AI meeting recorder that transcribes and highlights key moments from video calls.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "Internal/Undocumented",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "API is not publicly documented; existence of API key endpoint suggests private/partner access only.",
+    "evidence_url": "https://fathom.video",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - No Public API (Admin/Approval Gate)",
+    "verification_status": "Corrected in Pass 2 (was: Blocked - No Public API (Admin/Approval Gate))"
+  },
+  {
+    "app_id": 94,
+    "app_name": "Consensus",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "An AI-powered search engine that extracts and synthesizes findings from scientific research papers.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Admin/Approval Gate",
+    "api_surface": "Consensus API",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Search attempts returned 401 errors, indicating access is restricted and requires a valid API key obtainable via admin approval or partner sales contact.",
+    "evidence_url": "https://consensus.app/api-docs/",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Admin/Approval Gate)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 95,
+    "app_name": "Reducto",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "AI platform for document parsing and data extraction from complex documents.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "Document processing and extraction endpoints",
+    "existing_mcp": "None discovered",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "No public developer portal or documentation; API access requires direct interaction with the vendor.",
+    "evidence_url": "https://reducto.ai/",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 96,
+    "app_name": "Devin",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "Devin is an autonomous AI software engineer that plans, executes, and debugs complex software development tasks.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Paid Plan Required",
+    "api_surface": "REST API, MCP",
+    "existing_mcp": "Yes (Official Devin MCP server)",
+    "buildability_verdict": "Ready (Paid/Account Needed)",
+    "main_blocker": "Requires active Devin Team/Enterprise workspace for API/MCP key",
+    "evidence_url": "https://docs.devin.ai",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready (Paid/Account Needed) (Paid Plan Required)",
+    "verification_status": "Human Audit Fix (Clarified paid workspace vs partner gate)"
+  },
+  {
+    "app_id": 97,
+    "app_name": "Higgsfield",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "An AI platform for creating high-quality video content from text and image prompts.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Admin/Approval Gate",
+    "api_surface": "Inferred via SDK/API usage",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready (Paid/Account Needed)",
+    "main_blocker": "Public API documentation is not directly exposed on the website, but internal keys suggest an existing (likely private or partner) API surface.",
+    "evidence_url": "https://higgsfield.ai/",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - No Public API (Partner / Sales Gated)",
+    "verification_status": "Corrected in Pass 2 (was: Blocked - No Public API (Partner / Sales Gated))"
+  },
+  {
+    "app_id": 98,
+    "app_name": "Mermaid CLI",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "A command-line tool for rendering Mermaid diagrams to SVG, PNG, or PDF format.",
+    "auth_methods": [
+      "No Public Auth"
+    ],
+    "access_type": "Open Source / Local",
+    "api_surface": "CLI (Command Line Interface)",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "CLI binary (mmdc; requires headless Chromium container, not REST API)",
+    "evidence_url": "https://github.com/mermaid-js/mermaid-cli",
+    "confidence_score": 10,
+    "pass1_verdict": "Ready Today (Open Source / Local)",
+    "verification_status": "Human Audit Verified (Local Node CLI wrapper)"
+  },
+  {
+    "app_id": 99,
+    "app_name": "YouTube Transcript",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "An API service that allows developers to extract transcripts from YouTube videos.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Self-Serve (Free/Trial)",
+    "api_surface": "REST API",
+    "existing_mcp": "None",
+    "buildability_verdict": "Ready Today",
+    "main_blocker": "None",
+    "evidence_url": "https://transcriptapi.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Ready Today (Self-Serve (Free/Trial))",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  },
+  {
+    "app_id": 100,
+    "app_name": "Grain",
+    "category": "AI, Research and Media-native",
+    "one_line_summary": "Grain is an AI-powered meeting recording and note-taking platform that captures, transcribes, and summarizes video meetings.",
+    "auth_methods": [
+      "API Key"
+    ],
+    "access_type": "Partner / Sales Gated",
+    "api_surface": "Unknown",
+    "existing_mcp": "None",
+    "buildability_verdict": "Blocked - Partner/Sales Gate",
+    "main_blocker": "Public developer documentation and API access are not exposed; documentation remains behind an authentication wall or requires sales enablement.",
+    "evidence_url": "https://grain.com/",
+    "confidence_score": 9,
+    "pass1_verdict": "Blocked - Partner/Sales Gate (Partner / Sales Gated)",
+    "verification_status": "Verified in Pass 2 via Doc Scrape"
+  }
+]
